@@ -1,0 +1,27 @@
+title: PPEE523's Blog
+
+description: >-
+  Personal website dedicated to AI research,
+  technical exploration and continuous learning.
+
+author: PPEE523
+
+url: "https://ppee523.github.io"
+baseurl: ""
+
+theme: minima
+
+lang: en
+timezone: Asia/Shanghai
+
+github_username: PPEE523
+
+markdown: kramdown
+highlighter: rouge
+
+show_excerpts: true
+
+header_pages:
+  - about.md
+  - research.md
+  - projects.md

@@ -1,8 +1,13 @@
 cv:
+  name: Xiaofan Liu
+  email: liu_xiaofan23@tju.edu.cn
   sections:
     Education:
       - studyType: Undergraduate studies
         area: Artificial Intelligence
+        institution: Tianjin University
+        start_date: '2024'
+        end_date: '2028'
     Research Interests:
       - bullet: Large language models, post-training, reinforcement learning, and alignment.
       - bullet: Trustworthy AI, federated learning, and parameter-efficient fine-tuning.

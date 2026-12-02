@@ -9,7 +9,7 @@
 
 ## Content and publication
 
-- The owner is an Artificial Intelligence undergraduate. Use the handle PPEE523 until an approved public name is supplied.
+- Xiaofan Liu is an Artificial Intelligence undergraduate at Tianjin University. Use PPEE523 as the GitHub handle.
 - Verify personal details, authorship, roles, dates, links, venues, and results before adding them. The federated learning survey is submitted. The owner leads the Federated LoRA project and contributed to RepairMind.
 - Only commit content suitable for a public repository, including source files, drafts, assets, and Git history. Keep private Obsidian notes, unpublished manuscripts, research plans, private experiment data, personal information, and credentials outside this repository.
 - Review individual Obsidian exports and all their attachments. Keep the article body intact during migration and use `docs/POST_TEMPLATE.md` for new posts.

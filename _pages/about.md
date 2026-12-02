@@ -17,7 +17,7 @@ latest_posts:
   limit: 3
 ---
 
-I am an undergraduate student majoring in Artificial Intelligence. My research interests include large language model post-training, reinforcement learning, alignment, and trustworthy AI. My research experience has focused on security and privacy in federated learning and on parameter-efficient fine-tuning with federated LoRA.
+I am an undergraduate student majoring in Artificial Intelligence at Tianjin University. My research interests include large language model post-training, reinforcement learning, alignment, and trustworthy AI. My research experience has focused on security and privacy in federated learning and on parameter-efficient fine-tuning with federated LoRA.
 
 ## Research Interests
 

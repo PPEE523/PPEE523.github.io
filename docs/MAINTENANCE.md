@@ -55,7 +55,7 @@ Remove-Item Env:AL_FOLIO_DOCKER_IMAGE
 
 在 `_config.yml` 中修改 `first_name`、`middle_name`、`last_name` 和 `description` 等身份信息，在 `_pages/about.md` 修改简介、研究兴趣和头像文件名，在 `_data/socials.yml` 配置已获准公开的账号。把头像放在 `assets/img/` 后更新首页的 `profile.image`。如果同时更换网站图标，请更新 `icon` 和 `apple_touch_icon`。
 
-待确认资料包括公开姓名、学校与就读时间、公开邮箱和其他账号、头像、VLA 实习机构和时间、奖项与荣誉、英文 PDF 简历，以及可公开的论文书目、仓库和项目素材。仅收录已经确认可公开的信息。
+变更公开姓名或邮箱时，同步检查首页与 `_data/cv.yml` 的联系方式。待确认资料包括其他公开账号、头像、VLA 实习机构和时间、奖项与荣誉、英文 PDF 简历，以及可公开的论文书目、仓库和项目素材。仅收录已经确认可公开的信息。
 
 有真实新闻时，将 Markdown 放进 `_news/`，设定 `date` 和可选的 `inline: true`。在 `_pages/news.md` 去掉 `published: false`，再将首页的 `announcements.enabled` 设为 `true`。首页只展示已确认可公开的动态。
 

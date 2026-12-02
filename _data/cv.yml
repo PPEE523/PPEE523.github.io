@@ -1,0 +1,21 @@
+cv:
+  sections:
+    Education:
+      - studyType: Undergraduate studies
+        area: Artificial Intelligence
+    Research Interests:
+      - bullet: Large language models, post-training, reinforcement learning, and alignment.
+      - bullet: Trustworthy AI, federated learning, and parameter-efficient fine-tuning.
+    Research Experience:
+      - label: Federated learning security and privacy survey
+        details: Student first author. Manuscript submitted.
+      - label: Federated LoRA
+        details: Project lead for a national undergraduate innovation and entrepreneurship training project on parameter-efficient federated fine-tuning for AI access control.
+    Internship Experience:
+      - bullet: Vision-language-action (VLA) algorithm internship.
+    Selected Projects:
+      - bullet: RepairMind, an AI-assisted repair system (contributor).
+      - bullet: Deep learning and LLM post-training learning projects.
+    # Awards and Honors entries can be added after confirmation.
+    Technical Skills:
+      - bullet: Python and PyTorch for deep learning practice.

@@ -1,0 +1,7 @@
+---
+layout: post
+---
+{% assign words = content | strip_html | number_of_words: 'cjk' %}
+{% assign minutes = words | divided_by: 180 | plus: 1 %}
+<p class="post-meta">{{ minutes }} min read</p>
+{{ content }}

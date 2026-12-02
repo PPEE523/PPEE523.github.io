@@ -1,8 +1,9 @@
 ---
-layout: post
 title: "Hello World"
 date: 2026-12-02
 categories: [Personal]
+description: An introduction to my AI research and engineering blog.
+tags: [LLM Post-Training, Trustworthy AI, Federated Learning]
 ---
 
 # Welcome to My Blog

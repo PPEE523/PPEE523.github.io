@@ -1,0 +1,5 @@
+*
+!Gemfile
+!Gemfile.lock
+!bin/
+!bin/entry_point.sh

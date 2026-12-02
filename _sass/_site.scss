@@ -1,0 +1,68 @@
+:root {
+  --global-theme-color: #245b89;
+  --global-hover-color: var(--global-theme-color);
+}
+
+html[data-theme="dark"] {
+  --global-theme-color: #8bbcef;
+  --global-hover-color: var(--global-theme-color);
+  --global-hover-text-color: #151a20;
+}
+
+.profile {
+  max-width: 14rem;
+}
+
+@media (max-width: 575.98px) {
+  .profile {
+    width: clamp(4.5rem, 22vw, 6.25rem);
+  }
+}
+
+.projects > .row {
+  row-gap: 1rem;
+}
+
+.projects .card-title {
+  font-size: 1.4rem;
+}
+
+.selected-projects {
+  clear: both;
+  margin-bottom: 0.75rem;
+}
+
+.project-details {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 0.5rem 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.project-details dt {
+  margin: 0;
+  font-weight: 500;
+}
+
+.project-details dd {
+  margin: 0;
+}
+
+.cv #education + .card .list-group {
+  list-style: none;
+  padding-left: 0;
+}
+
+.cv #education + .card .date-column:not(:has(.badge, .location)) {
+  display: none;
+}
+
+.blog-archives ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+}
+
+.post-content .highlight pre {
+  overflow-x: auto;
+}

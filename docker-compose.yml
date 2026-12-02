@@ -1,0 +1,12 @@
+services:
+  jekyll:
+    image: ${AL_FOLIO_DOCKER_IMAGE:-amirpourmand/al-folio@sha256:5c4851775ffdc210902082d45d7f3b5b65a8464bd86dec5f42b4f9d6c47524e0}
+    command: ["/bin/bash", "/srv/jekyll/bin/entry_point.sh"]
+    ports:
+      - "127.0.0.1:${AL_FOLIO_PORT:-8080}:8080"
+      - "127.0.0.1:35729:35729"
+    volumes:
+      - .:/srv/jekyll
+    environment:
+      BUNDLE_FROZEN: "true"
+      JEKYLL_ENV: development

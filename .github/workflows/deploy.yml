@@ -1,0 +1,76 @@
+name: Deploy site
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  JEKYLL_ENV: production
+  BUNDLE_FROZEN: "true"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Set up Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3.14"
+          bundler-cache: true
+      - name: Set up Node for the Jekyll minifier
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install ImageMagick
+        run: sudo apt-get update && sudo apt-get install -y imagemagick
+      - name: Build Jekyll site
+        run: |
+          bundle exec jekyll build
+          touch _site/.nojekyll
+          cp LICENSE _site/LICENSE
+      - name: Save site for deployment
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/upload-artifact@v4
+        with:
+          name: jekyll-site
+          path: _site
+          include-hidden-files: true
+          if-no-files-found: error
+
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Restore built site
+        uses: actions/download-artifact@v4
+        with:
+          name: jekyll-site
+          path: _site
+      - name: Publish the static site to gh-pages
+        uses: JamesIves/github-pages-deploy-action@v4
+        with:
+          branch: gh-pages
+          folder: _site
+          force: false
+          token: ${{ secrets.PAGES_DEPLOY_TOKEN || github.token }}

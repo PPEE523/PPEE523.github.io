@@ -1,0 +1,19 @@
+---
+layout: page
+---
+<dl class="project-details">
+  <dt>Role</dt>
+  <dd>{{ page.role | escape }}</dd>
+  <dt>Status</dt>
+  <dd>{{ page.status | escape }}</dd>
+  <dt>Category</dt>
+  <dd>{{ page.category | escape }}</dd>
+  <dt>Topics</dt>
+  <dd>{{ page.tags | join: ' · ' | escape }}</dd>
+  {% if page.repository %}
+    <dt>Code</dt>
+    <dd><a href="{{ page.repository | escape }}">GitHub repository</a></dd>
+  {% endif %}
+</dl>
+
+{{ content }}

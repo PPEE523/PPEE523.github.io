@@ -1,0 +1,3 @@
+# Keep the Docker entry point and acknowledged Sass checksum stable across hosts.
+*.sh text eol=lf
+assets/css/main.scss text eol=lf
